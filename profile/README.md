@@ -35,8 +35,4 @@ Stories that text back.
 | `momo-docs` | Site | docs | The user manual, built with mdBook. |
 | `momo-content` | Content & skills | content | Project templates and example games. |
 
-`momo-game-creator` (the six-skill game creation pipeline) is **local-only — not
-published to the org**; it stays in the workspace and is excluded from the org
-(git remote deletion pending, 2026-12-16).
-
 All repositories: [github.com/momo-systems](https://github.com/momo-systems)
