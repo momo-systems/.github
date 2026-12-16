@@ -1,5 +1,9 @@
 # Momo Systems
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/momo-systems/.github/main/profile/assets/org-banner.png" alt="Momo Systems - stories that text back" width="100%">
+</p>
+
 Stories that text back.
 
 ## Repositories
@@ -36,3 +40,7 @@ Stories that text back.
 | `momo-content` | Content & skills | content | Project templates and example games. |
 
 All repositories: [github.com/momo-systems](https://github.com/momo-systems)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/momo-systems/.github/main/profile/assets/org-lockup-white-on-charcoal.png" alt="Momo" width="200">
+</p>
