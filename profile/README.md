@@ -4,8 +4,6 @@
   <img src="https://raw.githubusercontent.com/momo-systems/.github/main/profile/assets/org-banner.png" alt="Momo Systems - stories that text back" width="100%">
 </p>
 
-Stories that text back.
-
 ## Repositories
 
 | Repository | Tier | Kind | Purpose |
